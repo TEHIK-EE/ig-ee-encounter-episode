@@ -1,6 +1,6 @@
 [//]: # (REPLACE_ME: Should replace with domain specific introduction)
 ### Intro
-This implementation guide is for encounter, episode of care and condition.
+Testime kas midagi muutub? This implementation guide is for encounter, episode of care and condition.
 
 #### Source code
 [//]: # (REPLACE_ME: Use project specific GitHub repository URL)
