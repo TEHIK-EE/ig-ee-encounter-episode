@@ -1,5 +1,5 @@
 [//]: # (REPLACE_ME: Should replace with domain specific introduction)
-### Intro
+### Testime kas midagi muutub?
 Testime kas midagi muutub? This implementation guide is for encounter, episode of care and condition.
 
 #### Source code
