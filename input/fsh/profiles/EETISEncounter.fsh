@@ -5,9 +5,11 @@ Title: "EE TIS Encounter"
 Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT v KONTAKT)"
 * extension contains
     ExtensionEETISSummary named summary 0..1 and
-    ExtensionEETISEoCorEncounterReference named relations 0..*
+    ExtensionEETISEoCorEncounterReference named relations 0..* and
+    ExtensionEETISCommunicationType named communication 0..1
 * extension[summary] ^short = "Textual summary of encounter when needed. (ee Vabatekstiline kokkuvõte tervishoiukontaktist.)"    
 * extension[relations] ^short = "Related encounter when needed. (ee KAS partOf LAHENDAKS SELLE VAJADUSE ÄRA?!?!?! )"
+* extension[communication] ^short = "(ee SUHTLUSVIIS)"
 * meta.versionId ^short = "(ee Versiooni identifikaator)"
 * meta.security ^short = "Confidentiality for patient, practitioner and trustee. (ee Konfidentsiaalsus siia? HL7 codesystem. Seda saaks ka sliceda...? Konf.patsiendile/konf arstile/konf usaldusisikule, 3 slice.)"
 * identifier ^short = "Identifier for local systems and across systems. (ee Identifikaator TTO siseseks kasutamiseks ja IS üleselt. NB! Vaja erinevaid systemeid.)"
@@ -47,6 +49,7 @@ Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT v KONTAKT)"
 * actualPeriod ^short = "When encounter started and ended? (ee TEGELIK PERIOOD. Millal kontakt algas ja lõppes)"
 * location.location only Reference(EEBaseLocation)
 * location ^short = "Physical location of encounter (ee Füüsiline asukoht kus kontakt toimus (Muuta SPD-referentsiks kui valmis!)"
+* location.form ^short = "(kas siia võiks panna TOIMUMISKOHA LIIK?)"
 * reason ^short = "Reason(s) for encounter (ee Põhjused, miks tervishoiukontakt toimus)"
 //* reason.value only CodeableReference(Condition)
 * diagnosis ^short = "All diagnosis that are related to this encounter (ee Kõik diagnoosid, mis on seotud tervishoiukontaktiga.)"
