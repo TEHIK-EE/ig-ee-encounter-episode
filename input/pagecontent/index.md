@@ -42,3 +42,15 @@ Menu and page name mappings are defined in **sushi-config.yaml** file.
 ### Build and deploy
 
 Building and deploying information is located in [GitHub](https://github.com/TEHIK-EE/ig-ee-starter) project [README](https://github.com/TEHIK-EE/ig-ee-starter/blob/main/README.md) file. 
+
+### Intellectual Property Considerations
+
+{% include ip-statements.xhtml %}
+
+### Dependencies
+
+{% include dependency-table.xhtml %}
+
+### Global Profiles
+
+{% include globals-table.xhtml %}
