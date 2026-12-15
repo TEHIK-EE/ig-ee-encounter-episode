@@ -1,0 +1,38 @@
+# ee.fhir.encounterepisode#0.1.0: TEHIK FHIR IG Encounter and Episode of Care(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Downloads](en/downloads.md)
+* [Contacts](en/contacts.md)
+* [Diagram examples](en/page1.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Sample page 2](en/page2.md)
+* [Search](en/search.md)
+
+## Resources
+
+### Logicals
+
+* [Tervishoiukontakt. TEST](en/StructureDefinition-EETISEncounterLM.md)
+
+### Resource Profiles
+
+* [EE TIS Stationary Encounter](en/StructureDefinition-ee-tis-encounter-stationary.md)
+* [EE TIS Encounter](en/StructureDefinition-ee-tis-encounter.md)
+* [EE TIS Episode of Care](en/StructureDefinition-ee-tis-episode-of-care.md)
+
+### Extensions
+
+* [Communication (ee SUHTLUSVIIS)](en/StructureDefinition-ee-tis-communication-type.md)
+* [EoC or Encounter reference](en/StructureDefinition-ee-tis-eoc-or-encounter-reference.md)
+* [Any free form text needed](en/StructureDefinition-ee-tis-summary.md)
+
+### ImplementationGuides
+
+* [TEHIK FHIR IG Encounter and Episode of Care](en/ImplementationGuide-ee.fhir.encounterepisode.md)
+
+### Examples
+
+* [encounter1 (Encounter)](en/Encounter-encounter1.md)
+* [episodeofcare1 (EpisodeOfCare)](en/EpisodeOfCare-episodeofcare1.md)

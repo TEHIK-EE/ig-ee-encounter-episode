@@ -1,0 +1,23 @@
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-ee.fhir.encounterepisode.json	6793	-	0	0	0	0	0	0	3	33	0	0	0	0	0	0	0	0	0	0	0	40	50	0	0	0	0	0	1
+fsh-generated/resources/Encounter-encounter1.json	4044	4	0	0	2	0	0	0	1	166	0	0	0	0	0	0	0	1	0	0	0	11	25	0	0	0	0	0	0
+fsh-generated/resources/EpisodeOfCare-episodeofcare1.json	2308	1	0	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	10	18	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-EETISEncounterLM.json	10068	7	0	31	0	0	0	0	0	49	0	0	1	0	0	0	0	0	0	0	0	24	1297	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-ee-tis-communication-type.json	1653	2	0	11	1	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	0	13	206	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-ee-tis-encounter-stationary.json	8001	8	0	55	0	0	0	0	0	38	0	0	0	0	0	0	0	1	0	0	0	84	753	0	0	0	5	0	2
+fsh-generated/resources/StructureDefinition-ee-tis-encounter.json	10325	10	0	52	0	0	0	0	0	36	0	0	0	0	0	0	0	1	0	0	0	57	507	0	0	0	6	0	0
+fsh-generated/resources/StructureDefinition-ee-tis-eoc-or-encounter-reference.json	2048	3	0	6	0	0	1	0	0	36	0	0	0	0	0	0	0	0	0	0	0	10	133	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-ee-tis-episode-of-care.json	7005	6	0	23	0	0	0	0	0	20	0	0	1	0	0	0	0	0	0	0	0	29	364	0	0	0	3	0	1
+fsh-generated/resources/StructureDefinition-ee-tis-summary.json	1586	2	0	7	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	9	144	0	0	0	1	0	0
+/fsh-generated/includes/fsh-link-references.md	615	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1744	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/search.xml	337	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	50	0	0	0	0	0	0
+/input/pagecontent/page2.md	87	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+/input/pagecontent/page1.md	290	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/contacts.md	373	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/index.md	1519	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/downloads.xml	238	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	47	0	0	0	0	0	0
+/input/images	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/robots.txt	24	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0
