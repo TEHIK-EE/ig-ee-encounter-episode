@@ -1,4 +1,4 @@
-Instance: episodeofcare1
+/*Instance: episodeofcare1
 InstanceOf: EpisodeOfCare
 Usage: #example
 Title: "Example of episode of care"
@@ -29,3 +29,4 @@ Description: "Näidis raviepisoodist: ambulatoorne uroloogia raviepisood, mis on
 * managingOrganization = Reference(Organization/org-tallinna-haigla)
 * careManager = Reference(Practitioner/prac-jaan-mets)
 //* careTeam[0] = Reference(CareTeam/careteam-uroloogia-001)
+*/

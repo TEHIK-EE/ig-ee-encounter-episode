@@ -2,67 +2,71 @@ Profile: EETISEncounter
 Parent: EEBaseEncounter
 Id: ee-tis-encounter
 Title: "EE TIS Encounter"
-Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT v KONTAKT)"
+Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT)"
+* meta.versionId 0..1
+* meta.versionId ^short = "(ee Versiooni number. Tekib TIS-is automaatselt iga muudatusega)"
 * extension contains
     ExtensionEETISSummary named summary 0..1 and
-    ExtensionEETISEoCorEncounterReference named relations 0..* and
-    ExtensionEETISCommunicationType named communication 0..1
-* extension[summary] ^short = "Textual summary of encounter when needed. (ee Vabatekstiline kokkuvõte tervishoiukontaktist.)"    
-* extension[relations] ^short = "Related encounter when needed. (ee KAS partOf LAHENDAKS SELLE VAJADUSE ÄRA?!?!?! )"
-* extension[communication] ^short = "(ee SUHTLUSVIIS)"
-* meta.versionId ^short = "(ee Versiooni identifikaator)"
-* meta.security ^short = "Confidentiality for patient, practitioner and trustee. (ee Konfidentsiaalsus siia? HL7 codesystem. Seda saaks ka sliceda...? Konf.patsiendile/konf arstile/konf usaldusisikule, 3 slice.)"
-* identifier ^short = "Identifier for local systems and across systems. (ee Identifikaator TTO siseseks kasutamiseks ja IS üleselt. NB! Vaja erinevaid systemeid.)"
+    ExtensionEETISChange named change 1..1
+* extension[summary] ^short = "(ee Vabatekstiline kokkuvõte ravist)"
+* extension[change] ^short = "(ee Muudatuse tegija ja muutmise aeg)"
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "system"
 * identifier ^slicing.rules = #open
-* identifier ^slicing.description = "When there is a need for local identifier and across systems identifier, different systems must be used."
+* identifier ^slicing.description = "When there is a need for local identifier and across systems identifier, different systems must be used. (ee Nb! SYSTEM PUUDU veel!)"
 * identifier ^slicing.ordered = false
+* identifier ^short = "(ee Tervishoiukontakti identifikaatorid)"
 * identifier contains
-    ttoLocalIdentifier 0..1 and
+    ttoLocalIdentifier 1..1 and
     crossTtoIdentifier 0..1
-* status ^short = "(ee HL7 loend, vaja tõlget.)"
+* identifier[ttoLocalIdentifier] ^short = "(ee TTO infosüsteemi identifikaator)"
+* identifier[crossTtoIdentifier] ^short = "(ee Keskne identifikaator, tekib TIS-is)"
+* status ^short = "(ee Tervishoiukontakti elutsükli olek. Kasutusel planned, in-progress, completed, cancelled ja entered-in-error)"
 * class 1..1
-* class ^short = "(ee KLASS. Describes the form of encounter (|ambulatoorne|,|statsionaarne|; HL7 loendile mäping+tõlge? Fix kood per profiil?)"
-* priority ^short = "(ee ERAKORRALISUS. |erakorraline|, |vältimatu|, |plaaniline| - kas saab HL7 loendit kasutada?)"
-* type ^short = "Types of encounter. (ee Tervishoiukontakti TÜÜP |visiit|,|videokonsultatsioon|, |email|, |telefonikonsultatsioon|, ja LIIK (|esmane|, |korduv|). ( VAJA LOENDIT kas korduva lahendada re-admissioniga? Kui see pole täidetud on alati esmane???)"
-* type ^slicing.discriminator.type = #value
-* type ^slicing.discriminator.path = "system"
-* type ^slicing.rules = #open
-* type ^slicing.ordered = false
-* type contains
-    encounterType 0..1 and
-    encounterRecurrence 0..1
-* type[encounterType] ^short = "tervishoiukontakti tüüp (näiteks |visiit|,|videokonsultatsioon|, |email|, |telefonikonsultatsioon|)"
-* type[encounterRecurrence] ^short = "kontakti liik (|esmane|, |korduv|)"
-* plannedStartDate ^short = "When the encounter is supposed to start. (ee Kontakti planeeritud algusaeg)"
-* plannedEndDate ^short = "When the encounter is supposed to end. (ee Kontakti planeeeritud lõpuaeg)"
-* serviceType ^short = "AMB.teenuste loend?????"
-* subject only Reference($ee-mpi-patient or EEBasePatient)
-* subject ^short = "Patient reference from MPI. (ee VIIDE patsiendile, PÜT!)"
-//* basedOn only Reference(ServiceRequest)
-* basedOn ^short = "Refferral or other document that is related to this encounter. (ee SAATEKIRI või muu dokument, mis on seotud tervishoiukontaktiga. NB! ServiceRequest pole profileeritud.)"
-* participant.actor only Reference(EEBasePractitioner or EEBaseRelatedPerson or EEBasePractitionerRole)
-* participant.actor.type ^short = "(ee Osaluse tüüp. NB! vaja uut loendit? |sotsiaaltöötaja|,|tõlk|,|kogemusnõustaja| jne)"
-* participant ^short = "Use references to SPD when it is published! (ee Tervishoiukontakti osalejad PEAKSID tulema SPD-st, siis kui see avaldatud on. SLICE muu abipersonal!))"
-* participant.period ^short = "(ee Osaluse periood. Kui kaua osaleja ja patsient kontaktis olid.)"
-* actualPeriod ^short = "When encounter started and ended? (ee TEGELIK PERIOOD. Millal kontakt algas ja lõppes)"
-* location.location only Reference(EEBaseLocation)
-* location ^short = "Physical location of encounter (ee Füüsiline asukoht kus kontakt toimus (Muuta SPD-referentsiks kui valmis!)"
-* location.form ^short = "(kas siia võiks panna TOIMUMISKOHA LIIK?)"
-* reason ^short = "Reason(s) for encounter (ee Põhjused, miks tervishoiukontakt toimus)"
-//* reason.value only CodeableReference(Condition)
-* diagnosis ^short = "All diagnosis that are related to this encounter (ee Kõik diagnoosid, mis on seotud tervishoiukontaktiga.)"
-//* diagnosis.condition only CodeableReference(Condition)
-* serviceProvider only Reference(EEBaseOrganization)
+* class ^short = "(ee Tervishoiukontakti tüüp: ambulatoorne, statsionaarne, päevaravi, EMO, kiirabi. Siia vaja loendit!)"
+* serviceType ^short = "(ee Osutatud tervishoiuteenus. Siia vaja loendit!)"
+* subject 1..1
+* subject only Reference($ee-mpi-patient)
+* subject ^short = "(ee Patsient MPI-ist, ka tundmatu või anonüümne.)"
+* subjectStatus 0..0
+* episodeOfCare 1..1
+* episodeOfCare only Reference(EETISEpisodeOfCare)
+* episodeOfCare ^short = "(ee Juhtum, mille alla Tervishoiukontakt kuulub)"
+* careTeam 0..0
 * serviceProvider 1..1
-* serviceProvider ^short = "Use SPD when it is published! (ee TTO, kelle juures Tervishoiukontakt toimus.)"
-* admission ^short = "Haiglaravi lõppemise tulemus - seisund, kuhu (koju/teise ttosse), asukoht, vabatekst (!?); (kas re-admissioniga võiks lahendada esmane/korduv?)"
-* episodeOfCare ^short = "EoC that is related to this encounter (ee Raviepisood, millega see kontakt seotud on)"
-* episodeOfCare 1..1 
+* serviceProvider only Reference(EESPDOrganization)
+* serviceProvider ^short = "(ee Haldav TTO. Peab olema sama mis Juhtumil managingOrganization)"
+* participant ^short = "(ee Tervishoiukontaktis osalenud isikud. Nt tõlk.)"
+* participant.type 0..1
+* participant.type ^short = "(ee Osaleja roll. Tervishoiutöötajal kohustuslik. Siia vaja loendit!)"
+* participant.period ^short = "(ee Osalemise periood)"
+* participant.actor 1..1
+* participant.actor only Reference(EESPDPractitioner or EESPDPractitionerRole or EEBaseRelatedPerson)
+* participant.actor ^short = "(ee Viide osalejale)"
+* actualPeriod ^short = "(ee Tegelik periood)"
+* actualPeriod.start ^short = "(ee Tegelik algus. Kohustuslik, kui status=in-progress või completed)"
+* actualPeriod.end ^short = "(ee Tegelik lõpp. Kohustuslik, kui status=completed)"
+* reason ^short = "(ee Tervishoiukontakti põhjus)"
+* reason.use ^short = "(ee Põhjuse kasutusotstarve)"
+* reason.value ^short = "(ee RHK-10 kood, viide kliinilisele teabele või vabatekst. Siia vaja loendit!)"
+* diagnosis ^short = "(ee Tervishoiukontaktiga seotud diagnoosid. NB! Eraldi teenus)"
+* diagnosis.condition 1..1
+* diagnosis.condition ^short = "(ee Viide diagnoosikande konkreetsele versioonile)"
+* diagnosis.use 1..1
+* diagnosis.use ^short = "(ee Diagnoosi roll, nt põhi või kaasuv. Siia vaja loendit!)"
+* admission ^short = "(ee Vastuvõtu ja lahkumise andmed, ka ambulatoorsel visiidil)"
+* admission.reAdmission ^short = "(ee Tervishoiukontakti liik: esmane või korduv visiit, statsionaaris korduv hospitaliseerimine. Siia vaja loendit!)"
+* admission.dischargeDisposition ^short = "(ee Haiglaravi lõppemise tulemus: suunamise või suundumise tüüp, täpsustus vabatekstina text väljal. Siia vaja loendit!)"
+* admission.destination ^short = "(ee TTO, kuhu patsient suunati)"
+* location 0..1
+* location ^short = "(ee Füüsiline toimumiskoht)"
+* location.location only Reference(EESPDLocation)
+* location.location ^short = "(ee Viide toimumiskohale, aadress on Location ressursis)"
+* account 0..0
+* dietPreference 0..0
 * specialArrangement 0..0
 * specialCourtesy 0..0
-* dietPreference 0..0
-* account 0..0
 * virtualService 0..0
 * length 0..0
+
+* obeys ee-tis-enc-1 and ee-tis-enc-2 and ee-tis-enc-3 and ee-tis-enc-4

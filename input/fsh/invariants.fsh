@@ -18,3 +18,28 @@ Invariant: ee-tis-eoc-amb-1
 Description: "Kiirabi Juhtumi olek saab olla ainult aktiivne, lõpetatud või ekslikult sisestatud."
 Severity: #error
 Expression: "status = 'active' or status = 'finished' or status = 'entered-in-error'"
+
+Invariant: ee-tis-enc-1
+Description: "Aktiivsel ja lõpetatud Tervishoiukontaktil peab olema tegeliku perioodi algus."
+Severity: #error
+Expression: "(status = 'in-progress' or status = 'completed') implies actualPeriod.start.exists()"
+
+Invariant: ee-tis-enc-2
+Description: "Lõpetatud Tervishoiukontaktil peab olema tegeliku perioodi lõpp."
+Severity: #error
+Expression: "status = 'completed' implies actualPeriod.end.exists()"
+
+Invariant: ee-tis-enc-3
+Description: "Tervishoiutöötajast osalejal peab olema roll."
+Severity: #error
+Expression: "type.exists() or actor.reference.contains('RelatedPerson/')"
+
+Invariant: ee-tis-enc-4
+Description: "Osaleja periood peab jääma Tervishoiukontakti tegeliku perioodi sisse."
+Severity: #error
+Expression: "participant.where(period.start < %resource.actualPeriod.start or period.end > %resource.actualPeriod.end).empty()"
+
+Invariant: ee-tis-enc-5
+Description: "Ravivõimekuse periood peab jääma Tervishoiukontakti tegeliku perioodi sisse."
+Severity: #error
+Expression: "extension.where(url = 'https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-treatment-capability').extension.where(url = 'period').value.ofType(Period).where(start < %resource.actualPeriod.start or end > %resource.actualPeriod.end).empty()"
