@@ -2,15 +2,13 @@ Profile: EETISEpisodeOfCare
 Parent: EEBaseEpisodeOfCare
 Id: ee-tis-episode-of-care
 Title: "EE TIS Episode of Care"
-Description: "A profile for universal Episode of Care.(ee JUHTUM ehk raviepisood)"
+Description: "A profile for universal Episode of Care AND ambulatory episode. (ee JUHTUM ehk raviepisood. Kasutada ka ambulatoorse juhtumi puhul seda profiili.)"
 * meta.versionId ^short = "versiooni identifikaator. Automaatne versiooninumber, mis muutub iga andmekirje muudatusega (nt staatus, kuupäev, jne). "
 * meta.versionId 0..1
-* meta.security ^short = "Konfidentsiaalsus slice? patsiendile/arstile/eestkostjale"
+//* meta.security ^short = "Konfidentsiaalsus slice? patsiendile/arstile/eestkostjale"
 //* text ^short = "Episoodi vabatekstiline nimetus arsti poolt.TTO poolt pandud vabatekstiline nimetus. Väljakuvamise vaatest patsiendile - kui see on olemas, siis kuvada seda (on inimkeelsem patsiendile)."
 * extension contains
-    ExtensionEETISEoCorEncounterReference named relations 0..* and
-    ExtensionEETISSummary named eocName 0..1 and
-    ExtensionEETISChanger named changer 0..1
+    ExtensionEETISChange named change 1..1
 * identifier ^short = "Kas see oleks vaja sliceda?"
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "system"
@@ -44,13 +42,14 @@ Description: "A profile for universal Episode of Care.(ee JUHTUM ehk raviepisood
 * diagnosis.use 1..1
 * diagnosis.condition ^short = "(Viited diagnoosiregistri diagnoosikannete konkreetsetele versioonidele koos diagnoosirollidega.)"
 * diagnosis.condition 1..1
-* patient only Reference(EEBasePatient)
-* patient ^short = "(ee Nb! Siia vist ei saa panna MPI patient verified, juhul kui on ka muid patient viiteid vaja kasutada?)"
+* patient only Reference($ee-mpi-patient)
+* patient ^short = "(ee Nb! Siin on üldine abstraktne MPI patient, juhul kui on ka muid patient viiteid vaja kasutada nt anonüümne vms)"
 * managingOrganization only Reference(EESPDOrganization)
 * managingOrganization 1..1
 * careManager only Reference(EESPDPractitioner or EESPDPractitionerRole)
-* careManager ^short = "TTO (nt arst), kes vastutab patsiendi ravi koordineerimise eest episoodi vältel. TTO IS-i ja TTO sisese tööprotsessi kokkuleppe küsimus. Viide TTO-le vastavalt SPD andmestikule. Ei ole manuaalselt täidetav vaid TTO IS-is poolt automaatselt defineeritav ja määratav."
-* careTeam ^short = "(ee Episoodiga seotud tervishoiutöötajad või meeskonnad.)"
+* careManager ^short = "(ee Kas siin on siis selle isiku viide, kes esimesena juhtumi tekitab? Muutja Provenance või extensioni kaudu?)"
 //* referralRequest ^short = " (ee Viide saatekirjale või suunamisele, mille alusel episood algatati.)"
 * account 0..0 //^short = "(ee Episoodiga seotud arveldus- või finantskonto.)"
 * referralRequest 0..0
+* statusHistory 0..0
+* careTeam 0..0

@@ -8,6 +8,6 @@ Alias: $rhk-10 = https://fhir.ee/CodeSystem/rhk-10
 
 Alias: $sct = http://snomed.info/sct
 
-Alias: $ee-mpi-patient = https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified
+Alias: $ee-mpi-patient = https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient
 Alias: $amb-teenused = https://fhir.ee/CodeSystem/ambulatoorsed-vastuvotud
 Alias: $arrival-mode = http://terminology.hl7.org/CodeSystem/v2-0430
