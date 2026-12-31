@@ -23,5 +23,6 @@ Description: "A profile for day treatment encounter. (ee Päevaravi TERVISHOIUKO
 * plannedEndDate ^short = "(ee Planeeritud lõpp)"
 * admission.dischargeDisposition 0..0
 * admission.destination 0..0
+* careTeam 0..0
 
 * obeys ee-tis-enc-5

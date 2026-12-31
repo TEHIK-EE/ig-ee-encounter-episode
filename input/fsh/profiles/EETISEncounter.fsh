@@ -58,8 +58,8 @@ Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT)"
 * admission.dischargeDisposition ^short = "(ee Haiglaravi lõppemise tulemus: suunamise või suundumise tüüp, täpsustus vabatekstina text väljal. Siia vaja loendit!)"
 * admission.destination ^short = "(ee TTO, kuhu patsient suunati)"
 * location 0..1
-* location ^short = "(ee Füüsiline toimumiskoht)"
-* location.location only Reference(EESPDLocation)
+* location ^short = "(ee Füüsiline toimumiskoht. Viide POLE SPD, sest nt kiirabil võib olla toimumiskohaks patsiendi kodu, mida pole SPD-s)"
+* location.location only Reference(EEBaseLocation)
 * location.location ^short = "(ee Viide toimumiskohale, aadress on Location ressursis)"
 * account 0..0
 * dietPreference 0..0

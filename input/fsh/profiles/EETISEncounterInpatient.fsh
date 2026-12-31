@@ -21,5 +21,6 @@ Description: "A profile for inpatient/stationary encounter. (ee Statsionaarne TE
 * appointment ^short = "(ee Broneeringu viide)"
 * plannedStartDate ^short = "(ee Planeeritud algus)"
 * plannedEndDate ^short = "(ee Planeeritud lõpp)"
-* admission.dischargeDisposition ^short = "(ee Haiglaravi lõppemise tulemus: suunamise või suundumise tüüp, täpsustus vabatekstina text väljal. Täidetakse Juhtumi viimasel statsionaarsel kontaktil. Siia vaja loendit!)"
+* careTeam 0..0
+//* admission.dischargeDisposition ^short = "(ee Haiglaravi lõppemise tulemus: suunamise või suundumise tüüp, täpsustus vabatekstina text väljal. Täidetakse Juhtumi viimasel statsionaarsel kontaktil. Siia vaja loendit!)"
 * obeys ee-tis-enc-5

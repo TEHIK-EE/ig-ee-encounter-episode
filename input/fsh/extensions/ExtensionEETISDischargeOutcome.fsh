@@ -15,7 +15,7 @@ Context: EpisodeOfCare
 //* extension[disposition].valueCodeableConcept from EETISDischargeDispositionVS (required)
 * extension[destination] ^short = "(ee TTO, kuhu patsient suunati)"
 * extension[destination].value[x] 1..1
-* extension[destination].value[x] only Reference(EEBaseOrganization)
+* extension[destination].value[x] only Reference(EESPDOrganization)
 * extension[note] ^short = "(ee Suundumise vabatekstiline täpsustus)"
 * extension[note].value[x] 1..1
 * extension[note].value[x] only string

@@ -30,7 +30,7 @@ Description: "A profile for ambulance encounter. (ee Kiirabi TERVISHOIUKONTAKT)"
 * admission ^short = "(ee Kiirabi kontakti lõppemise andmed)"
 * admission.reAdmission 0..0
 * admission.dischargeDisposition ^short = "(ee Tervishoiukontakti tulemus: hospitaliseerimine, üleandmine (politseile, kiirabile, kellelegi teisele), surm. Kohustuslik, kui status=completed. Siia vaja loendit!)"
-* admission.destination only Reference(EEBaseOrganization)
+* admission.destination only Reference(EESPDOrganization)
 * admission.destination ^short = "(ee Haigla, kuhu patsient viidi)"
 * location ^short = "(ee Väljakutse sündmuskoht)"
 * location.location ^short = "(ee Viide sündmuskohale. Aadress, teejuhised ja GPS-koordinaadid on Location ressursis)"

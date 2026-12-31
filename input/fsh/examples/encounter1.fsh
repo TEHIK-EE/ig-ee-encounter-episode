@@ -1,4 +1,4 @@
-Instance: encounter1
+/*Instance: encounter1
 InstanceOf: Encounter
 Usage: #example
 Title: "Example of ambulatory encounter"
@@ -43,3 +43,4 @@ Description: "Näidis ambulatoorsest tervishoiukontaktist: rutiinne esmane visii
 * serviceProvider = Reference(Organization/org-tallinna-haigla)
 * episodeOfCare[0] = Reference(EpisodeOfCare/eoc-2024-001)
 * admission.dischargeDisposition = http://terminology.hl7.org/CodeSystem/discharge-disposition#home "Home"
+*/

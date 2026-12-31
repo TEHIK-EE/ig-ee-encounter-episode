@@ -18,26 +18,26 @@ Description: "A profile for universal Episode of Care AND ambulatory episode. (e
 * identifier contains
     ttoLocalIdentifier 1..1 and
     crossTtoIdentifier 0..1
-* identifier ^short = "Identifier. (ee Unikaalne identifikaator, mis määratleb konkreetse raviepisoodi. Luuakse automaatselt ja jääb püsima kogu elutsükli jooksul.)"
+* identifier ^short = "Identifier. (ee Unikaalne identifikaator, mis määratleb konkreetse juhtumi. Luuakse automaatselt ja jääb püsima kogu elutsükli jooksul.)"
 * status ^short = "(ee Juhtumi elutsükli olek. Näitab episoodi hetkeolekut ehk millises olekutsüklis see parajasti on. Kohustuslik väli.HL7 LOENDi tõlge?)"
 * statusHistory ^short = "(ee Loetleb varasemad olekud koos ajavahemikega, mil need kehtisid. Tekib süsteemis automaatselt muudatuste põhjal.)"
-* statusHistory.status ^short = "Varasem Episoodi olek.Sama loend nagu episoodi staatusel"
+* statusHistory.status ^short = "Varasem juhtumi olek. Sama loend nagu juhtumi staatusel"
 * statusHistory.status 1..1
 * statusHistory.period 1..1
-* statusHistory.period ^short = "Varasema Episoodi oleku periood (alguse ja lõpu kuupäev ning kellaajad.)"
+* statusHistory.period ^short = "Varasema juhtumi oleku periood (alguse ja lõpu kuupäev ning kellaajad.)"
 * type ^short = "(ee Juhtumi tüüp. ambulatoorne, statsionaarne, päevaravi, kiirabi. NB! LOEND ja fix väärtus per profiil?)"
 * type 1..1
-* period ^short = "(ee Määratleb episoodi alguse ja lõpu kuupäeva ning kellaaja. Vajalik kestvuse ja aruandluse jaoks. PLANEERITUD periood - kas võiks kombineerida status:planned+period? Kas neid on vaja samaaegselt näha? )"
+* period ^short = "(ee Määratleb juhtumi alguse ja lõpu kuupäeva ning kellaaja. Vajalik kestvuse ja aruandluse jaoks. PLANEERITUD periood - kas võiks kombineerida status:planned+period? Kas neid on vaja samaaegselt näha? )"
 * period.start 1..1
 * period.end 0..1
 * period.end ^short = "(ee Kohustuslik, kui status=finished, vaja invarianti?)"
 * reason ^short = "(ee Põhjuseks võib olla näiteks sümptom, diagnoositud või kahtlustatav terviseseisund, kliiniline leid, kavandatud tervishoiuprotseduur või muu asjaolu, näiteks liiklusõnnetus või juhiloa saamiseks tehtav tervisekontroll.)"
-* reason.use ^short = "Määratleb põhjuse kasutusotstarbe, st millist rolli konkreetne põhjus episoodis täidab."
+* reason.use ^short = "Määratleb põhjuse kasutusotstarbe, st millist rolli konkreetne põhjus juhtumis täidab."
 * reason.value ^short = "(ee RHK-10 kood asjaolu kohta, mis ei eelda eraldi diagnoosikannet. VÕI Viide muule asjakohasele kliinilisele teabele (nt kliiniline leid, kavandatud protseduur). Binding vaja teha!)"
 * reason.value.reference ^short = "(ee Viide diagnoosiregistri asjakohase diagnoosikande konkreetsele versioonile.)"
 * reason.value.concept.text ^short = "(ee Juhtumi põhjus vabatekstina, kui muu esitusviis ei sobi.)"
 * diagnosis 0..*
-* diagnosis ^short = "(ee Loetleb diagnoosid või seisundid, mis on episoodiga seotud.)"
+* diagnosis ^short = "(ee Loetleb diagnoosid või seisundid, mis on juhtumiga seotud.)"
 * diagnosis.use ^short = "(ee Viidatud diagnoosi roll Juhtumi kontekstis (nt põhi või kaasuv diagnoos). LOEND!)"
 * diagnosis.use 1..1
 * diagnosis.condition ^short = "(Viited diagnoosiregistri diagnoosikannete konkreetsetele versioonidele koos diagnoosirollidega.)"

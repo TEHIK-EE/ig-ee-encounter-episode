@@ -37,3 +37,4 @@ Description: "A profile for ambulatory encounter. (ee Ambulatoorne TERVISHOIUKON
 * admission.dischargeDisposition 0..0
 * admission.destination 0..0
 * location.form ^short = "(ee Toimumiskoha liik: TTO tegevuskoht, patsiendi kodu, muu. Kaugvastuvõtul ei täideta. Siia vaja loendit!)"
+* careTeam 0..0
