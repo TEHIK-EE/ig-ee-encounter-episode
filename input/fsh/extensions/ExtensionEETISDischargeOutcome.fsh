@@ -1,7 +1,7 @@
 Extension: ExtensionEETISDischargeOutcome
 Id: ee-tis-discharge-outcome
-Title: "EE TIS Discharge Outcome"
-Description: "Kuhu patsient haiglast väljakirjutamisel suunati või suundus."
+Title: "Extension EE TIS Discharge Outcome"
+Description: "Discharge outcome. (ee Kuhu patsient haiglast väljakirjutamisel suunati või suundus.)"
 Context: EpisodeOfCare
 * ^status = #draft
 * . ^short = "(ee Haiglaravi lõppemise tulemus)"

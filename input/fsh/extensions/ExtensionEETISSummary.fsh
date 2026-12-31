@@ -1,7 +1,7 @@
 Extension: ExtensionEETISSummary
 Id: ee-tis-summary
-Title: "Any free form text needed"
-Description: "Extension for the need of adding textual summary or any other free form text to resource"
+Title: "Extension EE TIS Summary"
+Description: "Extension for the need of adding textual summary or any other free form text to resource. (ee Vabatekst.)"
 * ^version = "1.0.0"
 * ^status = #draft
 * ^context[0].type = #element

@@ -1,4 +1,4 @@
-Extension: ExtensionEETISCommunicationType
+/*Extension: ExtensionEETISCommunicationType
 Id: ee-tis-communication-type
 Title: "Communication (ee SUHTLUSVIIS)"
 Description: "Extension for the need of adding type of communication. (ee Suhtlusviis kaug/ video/telefon)"
@@ -9,3 +9,4 @@ Description: "Extension for the need of adding type of communication. (ee Suhtlu
 * . ^short = "Extension for the need of adding type of communication. (ee Suhtlusviis kaug/ video/telefon)"
 * value[x] only CodeableConcept
 * value[x] ^binding.description = "Siia vaja LOENDIT"
+*/

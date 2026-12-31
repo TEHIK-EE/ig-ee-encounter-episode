@@ -1,6 +1,6 @@
 Logical: EETISEncounterLM
 Parent: Base
-Title: "Tervishoiukontakt. TEST"
+Title: "Loogiline mudel. Tervishoiukontakt. TEST"
 Description: """TEST model for Encounter"""
 //Characteristics: #can-be-target
 

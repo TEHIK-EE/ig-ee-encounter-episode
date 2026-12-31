@@ -1,7 +1,7 @@
 Extension: ExtensionEETISTreatmentCapability
 Id: ee-tis-treatment-capability
-Title: "EE TIS Treatment Capability"
-Description: "Ravikoha võimekus, millega patsienti Tervishoiukontakti ajal tegelikult raviti. (Endine VOODIPROFIIL)"
+Title: "Extension EE TIS Treatment Capability"
+Description: "Capability of the place where patient was having care. (ee Ravikoha võimekus, millega patsienti Tervishoiukontakti ajal tegelikult raviti. (Endine VOODIPROFIIL))"
 Context: Encounter
 * . ^short = "(ee Ravivõimekuse kanne)"
 * extension contains
