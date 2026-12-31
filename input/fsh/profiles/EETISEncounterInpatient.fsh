@@ -1,8 +1,8 @@
-Profile: EETISEncounterStationary
+Profile: EETISEncounterInpatient
 Parent: EETISEncounter
-Id: ee-tis-encounter-stationary
-Title: "EE TIS Encounter Stationary"
-Description: "A profile for stationary encounter. (ee Statsionaarne TERVISHOIUKONTAKT)"
+Id: ee-tis-encounter-inpatient
+Title: "EE TIS Encounter Inpatient"
+Description: "A profile for inpatient/stationary encounter. (ee Statsionaarne TERVISHOIUKONTAKT)"
 * extension contains
     $arrival-mode named modeOfArrival 0..1 and
     ExtensionEETISResponsibleUnit named responsibleUnit 1..1 and

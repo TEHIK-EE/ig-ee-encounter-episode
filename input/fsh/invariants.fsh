@@ -43,3 +43,13 @@ Invariant: ee-tis-enc-5
 Description: "Ravivõimekuse periood peab jääma Tervishoiukontakti tegeliku perioodi sisse."
 Severity: #error
 Expression: "extension.where(url = 'https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-treatment-capability').extension.where(url = 'period').value.ofType(Period).where(start < %resource.actualPeriod.start or end > %resource.actualPeriod.end).empty()"
+
+Invariant: ee-tis-enc-6
+Description: "Kiirabi Tervishoiukontakti olek saab olla ainult aktiivne, lõpetatud või ekslikult sisestatud."
+Severity: #error
+Expression: "status = 'in-progress' or status = 'completed' or status = 'entered-in-error'"
+
+Invariant: ee-tis-enc-7
+Description: "Lõpetatud kiirabi Tervishoiukontaktil peab olema tulemus."
+Severity: #error
+Expression: "status = 'completed' implies admission.dischargeDisposition.exists()"

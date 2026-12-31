@@ -32,7 +32,6 @@ Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT)"
 * episodeOfCare 1..1
 * episodeOfCare only Reference(EETISEpisodeOfCare)
 * episodeOfCare ^short = "(ee Juhtum, mille alla Tervishoiukontakt kuulub)"
-* careTeam 0..0
 * serviceProvider 1..1
 * serviceProvider only Reference(EESPDOrganization)
 * serviceProvider ^short = "(ee Haldav TTO. Peab olema sama mis Juhtumil managingOrganization)"
@@ -68,5 +67,7 @@ Description: "A profile for basic encounter. (ee TERVISHOIUKONTAKT)"
 * specialCourtesy 0..0
 * virtualService 0..0
 * length 0..0
+* careTeam ^short = "(ee Vaja Kiirabi profiilis, teistes mitte.)"
+* careTeam 0..*
 
 * obeys ee-tis-enc-1 and ee-tis-enc-2 and ee-tis-enc-3 and ee-tis-enc-4
