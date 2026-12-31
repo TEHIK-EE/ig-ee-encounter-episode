@@ -1,0 +1,349 @@
+{
+  "package": "ee.fhir.encounterepisode",
+  "version": "0.1.0",
+  "fhirVersion": "5.0.0",
+  "jurisdiction": "EE",
+  "extensions": [
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-change",
+      "title": "Extension EE TIS Change",
+      "types": [
+        "Reference",
+        "dateTime",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "integer64",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "CodeableReference",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "RatioRange",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Availability",
+        "ExtendedContactDetail",
+        "Dosage",
+        "Meta"
+      ]
+    },
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-discharge-condition",
+      "title": "Extension EE TIS Discharge Condition",
+      "types": [
+        "CodeableConcept"
+      ]
+    },
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-discharge-outcome",
+      "title": "Extension EE TIS Discharge Outcome",
+      "types": [
+        "CodeableConcept",
+        "Reference",
+        "string",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "integer64",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "CodeableReference",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "RatioRange",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Availability",
+        "ExtendedContactDetail",
+        "Dosage",
+        "Meta"
+      ]
+    },
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-emergency-response-centre-incident",
+      "title": "Extension EE TIS Emergency Response Centre Incident",
+      "types": [
+        "Identifier"
+      ]
+    },
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-responsible-unit",
+      "title": "Extension EE TIS Responsible Unit",
+      "types": [
+        "Reference",
+        "id",
+        "Extension",
+        "string",
+        "uri",
+        "Identifier",
+        "string"
+      ]
+    },
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-summary",
+      "title": "Extension EE TIS Summary",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-treatment-capability",
+      "title": "Extension EE TIS Treatment Capability",
+      "types": [
+        "CodeableConcept",
+        "CodeableConcept",
+        "CodeableConcept",
+        "CodeableConcept",
+        "Period",
+        "id",
+        "Extension",
+        "dateTime",
+        "dateTime",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "integer64",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "CodeableReference",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "RatioRange",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Availability",
+        "ExtendedContactDetail",
+        "Dosage",
+        "Meta"
+      ]
+    }
+  ],
+  "profiles": {
+    "Encounter": [
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter",
+        "title": "EE TIS Encounter"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-ambulance",
+        "title": "EE TIS Encounter Ambulance"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-ambulatory",
+        "title": "EE TIS Encounter Ambulatory"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-day-treatment",
+        "title": "EE TIS Encounter Day Treatment"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-emergency",
+        "title": "EE TIS Encounter Emergency"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-inpatient",
+        "title": "EE TIS Encounter Inpatient"
+      }
+    ],
+    "EpisodeOfCare": [
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care",
+        "title": "EE TIS Episode of Care"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care-ambulance",
+        "title": "EE TIS Episode of Care Ambulance"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care-day-treatment",
+        "title": "EE TIS Episode of Care Day Treatment"
+      },
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care-inpatient",
+        "title": "EE TIS Episode of Care Inpatient"
+      }
+    ],
+    "Provenance": [
+      {
+        "url": "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-provenance",
+        "title": "Provenance: EE TIS Muudatuse tegija"
+      }
+    ]
+  },
+  "usage": {
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice-explanation": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName": [
+      "StructureDefinition.differential.element.binding",
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
+      "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/encounter-modeOfArrival": [
+      "Encounter"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-hierarchy": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
+      "ImplementationGuide.dependsOn"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
+      "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
+      "StructureDefinition.snapshot"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-change": [
+      "Encounter",
+      "EpisodeOfCare"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-discharge-condition": [
+      "EpisodeOfCare"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-discharge-outcome": [
+      "EpisodeOfCare"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-emergency-response-centre-incident": [
+      "EpisodeOfCare"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-responsible-unit": [
+      "Encounter"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-summary": [
+      "Encounter"
+    ],
+    "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-treatment-capability": [
+      "Encounter"
+    ]
+  }
+}

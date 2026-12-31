@@ -1,0 +1,20 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-type",
+    "version" : "5.0.0",
+    "status" : "draft",
+    "name" : "EncounterType",
+    "title" : "Encounter Type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the type of encounter: a specific code indicating type of service provided.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/encounter-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.243",
+    "2.16.840.1.113883.4.642.3.248",
+    "2.16.840.1.113883.4.642.2.137"],
+    "sources" : ["2.16.840.1.113883.4.642.3.243",
+    "2.16.840.1.113883.4.642.3.248",
+    "2.16.840.1.113883.4.642.2.137"],
+    "uses" : {
+    },
+    "StructureDefinition-ee-tis-encounter-ambulatory.html" : "EE TIS Encounter Ambulatory"
+  }]
+}

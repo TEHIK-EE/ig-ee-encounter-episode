@@ -1,0 +1,1187 @@
+{
+  "date" : "Thu, 31 Dec, 2026 10:11:26 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-ee.fhir.encounterepisode.json",
+    "size" : 10034,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 23,
+      "length" : 9
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 24,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 57
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 1998
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 43
+    },
+    {
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 47
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-EETISEncounterLM.json",
+    "size" : 10102,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 13
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 27
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 49
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 953
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 24
+    },
+    {
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1091
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 397
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-change.json",
+    "size" : 3116,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 20
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 147
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 33,
+      "length" : 299
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 150
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-discharge-condition.json",
+    "size" : 1602,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 32
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 167
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 37
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-discharge-outcome.json",
+    "size" : 3678,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 103
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 19
+    },
+    {
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 222
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 90
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-emergency-response-centre-incident.json",
+    "size" : 1756,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 29
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 151
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 28
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-encounter-ambulance.json",
+    "size" : 6891,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 164
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 264
+    },
+    {
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 90
+    },
+    {
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 634
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 216
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 6
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-encounter-ambulatory.json",
+    "size" : 5547,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 37
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 54
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 140
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 48
+    },
+    {
+      "activity" : "generate2",
+      "start" : 35,
+      "length" : 498
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 122
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-encounter-day-treatment.json",
+    "size" : 4450,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 33
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 28
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 162
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 43
+    },
+    {
+      "activity" : "generate2",
+      "start" : 35,
+      "length" : 574
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 118
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-encounter-emergency.json",
+    "size" : 4474,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 38
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 22
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 126
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 42
+    },
+    {
+      "activity" : "generate2",
+      "start" : 36,
+      "length" : 543
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 101
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-encounter-inpatient.json",
+    "size" : 4139,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 45
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 118
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 41
+    },
+    {
+      "activity" : "generate2",
+      "start" : 36,
+      "length" : 469
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 94
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-encounter.json",
+    "size" : 11501,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 31
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 142
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 45
+    },
+    {
+      "activity" : "generate2",
+      "start" : 37,
+      "length" : 447
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 85
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-episode-of-care-ambulance.json",
+    "size" : 2255,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 23,
+      "length" : 59
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 16
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 88
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 29
+    },
+    {
+      "activity" : "generate2",
+      "start" : 37,
+      "length" : 248
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 72
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-episode-of-care-day-treatment.json",
+    "size" : 2522,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 25
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 102
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 26
+    },
+    {
+      "activity" : "generate2",
+      "start" : 38,
+      "length" : 217
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 61
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-episode-of-care-inpatient.json",
+    "size" : 3493,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 47
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 118
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 37
+    },
+    {
+      "activity" : "generate2",
+      "start" : 38,
+      "length" : 200
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 58
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-episode-of-care.json",
+    "size" : 8310,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 20
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 95
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 31
+    },
+    {
+      "activity" : "generate2",
+      "start" : 38,
+      "length" : 221
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 47
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-provenance.json",
+    "size" : 1978,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 35
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 42
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 54
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 38,
+      "length" : 166
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 33
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 2
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-responsible-unit.json",
+    "size" : 2006,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 23
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 38,
+      "length" : 107
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 15
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-summary.json",
+    "size" : 1602,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 15
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 86
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 12
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-treatment-capability.json",
+    "size" : 5475,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 23,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 23,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 24
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 16
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 60
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 19
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 205
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 26
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 46,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1744,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 1519
+  },
+  {
+    "name" : "/input/pagecontent/page1.md",
+    "size" : 290,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/search.xml",
+    "size" : 337,
+    "processes" : [{
+      "activity" : "generateLogicalMaps",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 43
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/page2.md",
+    "size" : 87
+  },
+  {
+    "name" : "/input/pagecontent/contacts.md",
+    "size" : 373,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.xml",
+    "size" : 238,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 35
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 1519,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/robots.txt",
+    "size" : 24,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
+  }]
+}

@@ -1,0 +1,140 @@
+[{
+  "id" : "ee.fhir.encounterepisode",
+  "type" : "ImplementationGuide",
+  "url" : "https://fhir.ee/encounter-episode/ImplementationGuide/ee.fhir.encounterepisode",
+  "version" : "0.1.0",
+  "name" : "TEHIK IG Encounter and Episode of Care"
+},
+{
+  "id" : "EETISEncounterLM",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/EETISEncounterLM",
+  "version" : "0.1.0",
+  "name" : "EETISEncounterLM"
+},
+{
+  "id" : "ee-tis-change",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-change",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISChange"
+},
+{
+  "id" : "ee-tis-discharge-condition",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-discharge-condition",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISDischargeCondition"
+},
+{
+  "id" : "ee-tis-discharge-outcome",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-discharge-outcome",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISDischargeOutcome"
+},
+{
+  "id" : "ee-tis-emergency-response-centre-incident",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-emergency-response-centre-incident",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISEmergencyResponseCentreIncident"
+},
+{
+  "id" : "ee-tis-encounter",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter",
+  "version" : "0.1.0",
+  "name" : "EETISEncounter"
+},
+{
+  "id" : "ee-tis-encounter-ambulance",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-ambulance",
+  "version" : "0.1.0",
+  "name" : "EETISEncounterAmbulance"
+},
+{
+  "id" : "ee-tis-encounter-ambulatory",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-ambulatory",
+  "version" : "0.1.0",
+  "name" : "EETISEncounterAmbulatory"
+},
+{
+  "id" : "ee-tis-encounter-day-treatment",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-day-treatment",
+  "version" : "0.1.0",
+  "name" : "EETISEncounterDayTreatment"
+},
+{
+  "id" : "ee-tis-encounter-emergency",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-emergency",
+  "version" : "0.1.0",
+  "name" : "EETISEncounterEmergency"
+},
+{
+  "id" : "ee-tis-encounter-inpatient",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-encounter-inpatient",
+  "version" : "0.1.0",
+  "name" : "EETISEncounterInpatient"
+},
+{
+  "id" : "ee-tis-episode-of-care",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care",
+  "version" : "0.1.0",
+  "name" : "EETISEpisodeOfCare"
+},
+{
+  "id" : "ee-tis-episode-of-care-ambulance",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care-ambulance",
+  "version" : "0.1.0",
+  "name" : "EETISEpisodeOfCareAmbulance"
+},
+{
+  "id" : "ee-tis-episode-of-care-day-treatment",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care-day-treatment",
+  "version" : "0.1.0",
+  "name" : "EETISEpisodeOfCareDayTreatment"
+},
+{
+  "id" : "ee-tis-episode-of-care-inpatient",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-episode-of-care-inpatient",
+  "version" : "0.1.0",
+  "name" : "EETISEpisodeOfCareInpatient"
+},
+{
+  "id" : "ee-tis-provenance",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-provenance",
+  "version" : "0.1.0",
+  "name" : "EETISProvenance"
+},
+{
+  "id" : "ee-tis-responsible-unit",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-responsible-unit",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISResponsibleUnit"
+},
+{
+  "id" : "ee-tis-summary",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-summary",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISSummary"
+},
+{
+  "id" : "ee-tis-treatment-capability",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.ee/encounter-episode/StructureDefinition/ee-tis-treatment-capability",
+  "version" : "0.1.0",
+  "name" : "ExtensionEETISTreatmentCapability"
+}]

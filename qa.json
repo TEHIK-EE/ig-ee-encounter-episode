@@ -1,0 +1,20 @@
+{
+  "url" : "https://fhir.ee/encounter-episode/ImplementationGuide/ee.fhir.encounterepisode",
+  "name" : "TEHIK IG Encounter and Episode of Care",
+  "title" : "TEHIK FHIR IG Encounter and Episode of Care",
+  "description" : "TEHIK IG project to Encounter and Episode of Care",
+  "status" : "draft",
+  "package-id" : "ee.fhir.encounterepisode",
+  "ig-ver" : "0.1.0",
+  "date" : "Thu, 31 Dec, 2026 10:11:26 +0000",
+  "dateISO8601" : "2026-12-31T10:11:26+00:00",
+  "errs" : 5,
+  "warnings" : 217,
+  "hints" : 35,
+  "broken-links" : 152,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "5.0.0",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1647742976
+}

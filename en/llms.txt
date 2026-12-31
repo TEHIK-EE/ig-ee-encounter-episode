@@ -1,0 +1,45 @@
+# ee.fhir.encounterepisode#0.1.0: TEHIK FHIR IG Encounter and Episode of Care(en)
+
+## Pages
+
+* [Home](index.md)
+* [Artifacts Summary](artifacts.md)
+* [Contacts](contacts.md)
+* [Diagram examples](page1.md)
+* [Sample page 2](page2.md)
+* [Search](search.md)
+* [Downloads](downloads.md)
+
+## Resources
+
+### Logicals
+
+* [Loogiline mudel. Tervishoiukontakt. TEST](StructureDefinition-EETISEncounterLM.md)
+
+### Resource Profiles
+
+* [EE TIS Encounter Ambulance](StructureDefinition-ee-tis-encounter-ambulance.md)
+* [EE TIS Encounter Ambulatory](StructureDefinition-ee-tis-encounter-ambulatory.md)
+* [EE TIS Encounter Day Treatment](StructureDefinition-ee-tis-encounter-day-treatment.md)
+* [EE TIS Encounter Emergency](StructureDefinition-ee-tis-encounter-emergency.md)
+* [EE TIS Encounter Inpatient](StructureDefinition-ee-tis-encounter-inpatient.md)
+* [EE TIS Encounter](StructureDefinition-ee-tis-encounter.md)
+* [EE TIS Episode of Care Ambulance](StructureDefinition-ee-tis-episode-of-care-ambulance.md)
+* [EE TIS Episode of Care Day Treatment](StructureDefinition-ee-tis-episode-of-care-day-treatment.md)
+* [EE TIS Episode of Care Inpatient](StructureDefinition-ee-tis-episode-of-care-inpatient.md)
+* [EE TIS Episode of Care](StructureDefinition-ee-tis-episode-of-care.md)
+* [Provenance: EE TIS Muudatuse tegija](StructureDefinition-ee-tis-provenance.md)
+
+### Extensions
+
+* [Extension EE TIS Change](StructureDefinition-ee-tis-change.md)
+* [Extension EE TIS Discharge Condition](StructureDefinition-ee-tis-discharge-condition.md)
+* [Extension EE TIS Discharge Outcome](StructureDefinition-ee-tis-discharge-outcome.md)
+* [Extension EE TIS Emergency Response Centre Incident](StructureDefinition-ee-tis-emergency-response-centre-incident.md)
+* [Extension EE TIS Responsible Unit](StructureDefinition-ee-tis-responsible-unit.md)
+* [Extension EE TIS Summary](StructureDefinition-ee-tis-summary.md)
+* [Extension EE TIS Treatment Capability](StructureDefinition-ee-tis-treatment-capability.md)
+
+### ImplementationGuides
+
+* [TEHIK FHIR IG Encounter and Episode of Care](ImplementationGuide-ee.fhir.encounterepisode.md)

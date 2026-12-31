@@ -1,0 +1,41 @@
+window.artifactsTableData = {
+  "en": {
+    "labels": {
+      "type":        "Type",
+      "category":    "Category",
+      "useGrouping": "Use grouping",
+      "clearAll":      "Clear all",
+      "linkToSection": "Link to this section",
+      "headings":      "Headings",
+      "headingsFull":  "Full",
+      "headingsTitle": "Title",
+      "headingsNone":  "None"
+    },
+    "groupDescriptions": {
+      "-str-logicalmodel": "These define data models that represent the domain covered by this implementation guide in more business-friendly terms than the underlying FHIR resources."
+      ,"-str-profile": "These define constraints on FHIR resources for systems conforming to this implementation guide."
+      ,"-str-extension": "These define constraints on FHIR data types for systems conforming to this implementation guide."
+    },
+    "rows": [
+      { "p":1, "gid":"-str-logicalmodel", "g":"Structures: Logical Models", "n":"Loogiline mudel. Tervishoiukontakt. TEST", "i":"EETISEncounterLM", "t":"StructureDefinition", "u":"StructureDefinition-EETISEncounterLM.html", "r":"StructureDefinition/EETISEncounterLM", "d":"<p>TEST model for Encounter</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Encounter", "i":"ee-tis-encounter", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-encounter.html", "r":"StructureDefinition/ee-tis-encounter", "d":"<p>A profile for basic encounter. (ee TERVISHOIUKONTAKT)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Encounter Ambulance", "i":"ee-tis-encounter-ambulance", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-encounter-ambulance.html", "r":"StructureDefinition/ee-tis-encounter-ambulance", "d":"<p>A profile for ambulance encounter. (ee Kiirabi TERVISHOIUKONTAKT)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Encounter Ambulatory", "i":"ee-tis-encounter-ambulatory", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-encounter-ambulatory.html", "r":"StructureDefinition/ee-tis-encounter-ambulatory", "d":"<p>A profile for ambulatory encounter. (ee Ambulatoorne TERVISHOIUKONTAKT)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Encounter Day Treatment", "i":"ee-tis-encounter-day-treatment", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-encounter-day-treatment.html", "r":"StructureDefinition/ee-tis-encounter-day-treatment", "d":"<p>A profile for day treatment encounter. (ee Päevaravi TERVISHOIUKONTAKT)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Encounter Emergency", "i":"ee-tis-encounter-emergency", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-encounter-emergency.html", "r":"StructureDefinition/ee-tis-encounter-emergency", "d":"<p>A profile for emergency department encounter. (ee EMO TERVISHOIUKONTAKT)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Encounter Inpatient", "i":"ee-tis-encounter-inpatient", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-encounter-inpatient.html", "r":"StructureDefinition/ee-tis-encounter-inpatient", "d":"<p>A profile for inpatient/stationary encounter. (ee Statsionaarne TERVISHOIUKONTAKT)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Episode of Care", "i":"ee-tis-episode-of-care", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-episode-of-care.html", "r":"StructureDefinition/ee-tis-episode-of-care", "d":"<p>A profile for universal Episode of Care AND ambulatory episode. (ee JUHTUM ehk raviepisood. Kasutada ka ambulatoorse juhtumi puhul seda profiili.)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Episode of Care Ambulance", "i":"ee-tis-episode-of-care-ambulance", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-episode-of-care-ambulance.html", "r":"StructureDefinition/ee-tis-episode-of-care-ambulance", "d":"<p>A profile for ambulance Episode of Care. (ee Kiirabi JUHTUM)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Episode of Care Day Treatment", "i":"ee-tis-episode-of-care-day-treatment", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-episode-of-care-day-treatment.html", "r":"StructureDefinition/ee-tis-episode-of-care-day-treatment", "d":"<p>A profile for day treatment Episode of Care. (ee Päevaravi JUHTUM)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"EE TIS Episode of Care Inpatient", "i":"ee-tis-episode-of-care-inpatient", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-episode-of-care-inpatient.html", "r":"StructureDefinition/ee-tis-episode-of-care-inpatient", "d":"<p>A profile for inpatient/stationary Episode of Care. (ee Statsionaarne JUHTUM)</p>" },
+      { "p":2, "gid":"-str-profile", "g":"Structures: Resource Profiles", "n":"Provenance: EE TIS Muudatuse tegija", "i":"ee-tis-provenance", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-provenance.html", "r":"StructureDefinition/ee-tis-provenance", "d":"<p>Juhtumi või Tervishoiukontakti iga versiooni muudatuse tegija ja muutmise aeg.</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Change", "i":"ee-tis-change", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-change.html", "r":"StructureDefinition/ee-tis-change", "d":"<p>Time and changer of latest modification of encounter/episode. (ee Juhtumi või Tervishoiukontakti viimase muudatuse tegija ja aeg.)</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Discharge Condition", "i":"ee-tis-discharge-condition", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-discharge-condition.html", "r":"StructureDefinition/ee-tis-discharge-condition", "d":"<p>Condition of patient when discharged. (ee Patsiendi seisund haiglast väljakirjutamisel.)</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Discharge Outcome", "i":"ee-tis-discharge-outcome", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-discharge-outcome.html", "r":"StructureDefinition/ee-tis-discharge-outcome", "d":"<p>Discharge outcome. (ee Kuhu patsient haiglast väljakirjutamisel suunati või suundus.)</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Emergency Response Centre Incident", "i":"ee-tis-emergency-response-centre-incident", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-emergency-response-centre-incident.html", "r":"StructureDefinition/ee-tis-emergency-response-centre-incident", "d":"<p>Additional Identifier for encounter if it bagun with emergency response centre incident. (ee Häirekeskuse juhtumi tunnus, kui kiirabi Juhtum sai alguse Häirekeskuse väljakutsest.)</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Responsible Unit", "i":"ee-tis-responsible-unit", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-responsible-unit.html", "r":"StructureDefinition/ee-tis-responsible-unit", "d":"<p>Unit that is responsible for the encounter. (ee TTO struktuuriüksus, mis vastutab Tervishoiukontakti eest.)</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Summary", "i":"ee-tis-summary", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-summary.html", "r":"StructureDefinition/ee-tis-summary", "d":"<p>Extension for the need of adding textual summary or any other free form text to resource. (ee Vabatekst.)</p>" },
+      { "p":3, "gid":"-str-extension", "g":"Structures: Extension Definitions", "n":"Extension EE TIS Treatment Capability", "i":"ee-tis-treatment-capability", "t":"StructureDefinition", "u":"StructureDefinition-ee-tis-treatment-capability.html", "r":"StructureDefinition/ee-tis-treatment-capability", "d":"<p>Capability of the place where patient was having care. (ee Ravikoha võimekus, millega patsienti Tervishoiukontakti ajal tegelikult raviti. (Endine VOODIPROFIIL))</p>" }
+    ]
+  }
+};

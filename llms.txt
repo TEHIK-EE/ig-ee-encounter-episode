@@ -1,0 +1,45 @@
+# ee.fhir.encounterepisode#0.1.0: TEHIK FHIR IG Encounter and Episode of Care(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Contacts](en/contacts.md)
+* [Diagram examples](en/page1.md)
+* [Sample page 2](en/page2.md)
+* [Search](en/search.md)
+* [Downloads](en/downloads.md)
+
+## Resources
+
+### Logicals
+
+* [Loogiline mudel. Tervishoiukontakt. TEST](en/StructureDefinition-EETISEncounterLM.md)
+
+### Resource Profiles
+
+* [EE TIS Encounter Ambulance](en/StructureDefinition-ee-tis-encounter-ambulance.md)
+* [EE TIS Encounter Ambulatory](en/StructureDefinition-ee-tis-encounter-ambulatory.md)
+* [EE TIS Encounter Day Treatment](en/StructureDefinition-ee-tis-encounter-day-treatment.md)
+* [EE TIS Encounter Emergency](en/StructureDefinition-ee-tis-encounter-emergency.md)
+* [EE TIS Encounter Inpatient](en/StructureDefinition-ee-tis-encounter-inpatient.md)
+* [EE TIS Encounter](en/StructureDefinition-ee-tis-encounter.md)
+* [EE TIS Episode of Care Ambulance](en/StructureDefinition-ee-tis-episode-of-care-ambulance.md)
+* [EE TIS Episode of Care Day Treatment](en/StructureDefinition-ee-tis-episode-of-care-day-treatment.md)
+* [EE TIS Episode of Care Inpatient](en/StructureDefinition-ee-tis-episode-of-care-inpatient.md)
+* [EE TIS Episode of Care](en/StructureDefinition-ee-tis-episode-of-care.md)
+* [Provenance: EE TIS Muudatuse tegija](en/StructureDefinition-ee-tis-provenance.md)
+
+### Extensions
+
+* [Extension EE TIS Change](en/StructureDefinition-ee-tis-change.md)
+* [Extension EE TIS Discharge Condition](en/StructureDefinition-ee-tis-discharge-condition.md)
+* [Extension EE TIS Discharge Outcome](en/StructureDefinition-ee-tis-discharge-outcome.md)
+* [Extension EE TIS Emergency Response Centre Incident](en/StructureDefinition-ee-tis-emergency-response-centre-incident.md)
+* [Extension EE TIS Responsible Unit](en/StructureDefinition-ee-tis-responsible-unit.md)
+* [Extension EE TIS Summary](en/StructureDefinition-ee-tis-summary.md)
+* [Extension EE TIS Treatment Capability](en/StructureDefinition-ee-tis-treatment-capability.md)
+
+### ImplementationGuides
+
+* [TEHIK FHIR IG Encounter and Episode of Care](en/ImplementationGuide-ee.fhir.encounterepisode.md)
