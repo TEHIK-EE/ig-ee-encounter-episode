@@ -4,7 +4,7 @@ Id: ee-tis-encounter-stationary
 Title: "EE TIS Encounter Stationary"
 Description: "A profile for stationary encounter. (ee Statsionaarne TERVISHOIUKONTAKT)"
 * extension contains
-    http://hl7.org/fhir/StructureDefinition/encounter-modeOfArrival named modeOfArrival 0..1 and
+    $arrival-mode named modeOfArrival 0..1 and
     ExtensionEETISResponsibleUnit named responsibleUnit 1..1 and
     ExtensionEETISTreatmentCapability named treatmentCapability 1..*
 * extension[modeOfArrival] ^short = "(ee Saabumise viis. Siia vaja loendit!)"
